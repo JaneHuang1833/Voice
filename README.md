@@ -136,7 +136,7 @@ python run_spillover_regression.py
 If you use this code or findings in your research, please cite:
 
 ```
-Huang, I. (2026). Voice: Earnings Call Emotion Analysis.
+Huang, J. (2026). Voice: Earnings Call Emotion Analysis.
 GitHub repository: https://github.com/JaneHuang1833/Voice
 ```
 
@@ -146,8 +146,8 @@ MIT License
 
 ## Contact
 
-**Author**: Ivy Huang
-**Email**: [Your Email]
+**Author**: Jane Huang
+**Email**: [Jane.Huang1833@gmail.com]
 **Project Date**: March 2026
 
 ## Acknowledgments
